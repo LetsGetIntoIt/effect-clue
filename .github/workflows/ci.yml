@@ -15,7 +15,7 @@ jobs:
     name: typecheck
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6.0.3
+      - uses: actions/checkout@v6.1.0
       - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6.4.0
         with:
@@ -28,7 +28,7 @@ jobs:
     name: lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6.0.3
+      - uses: actions/checkout@v6.1.0
       - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6.4.0
         with:
@@ -41,7 +41,7 @@ jobs:
     name: test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6.0.3
+      - uses: actions/checkout@v6.1.0
       - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6.4.0
         with:
@@ -54,7 +54,7 @@ jobs:
     name: knip
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6.0.3
+      - uses: actions/checkout@v6.1.0
       - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6.4.0
         with:
@@ -67,7 +67,7 @@ jobs:
     name: i18n-check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6.0.3
+      - uses: actions/checkout@v6.1.0
       - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6.4.0
         with:
@@ -89,7 +89,7 @@ jobs:
       SENTRY_ORG: ${{ vars.SENTRY_ORG }}
       SENTRY_PROJECT: ${{ vars.SENTRY_PROJECT }}
     steps:
-      - uses: actions/checkout@v6.0.3
+      - uses: actions/checkout@v6.1.0
       - uses: pnpm/action-setup@v6.0.9
       - uses: actions/setup-node@v6.4.0
         with:
